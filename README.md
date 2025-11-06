@@ -22,6 +22,6 @@ O script mostra:
 
 ---
 
-**Autor:** [Seu Nome]  
+**Autor:** João Marcos A. Lima  
 📅 Criado em: Novembro/2025  
 🧩 Categoria: Aprendizado / Estágio em IA
